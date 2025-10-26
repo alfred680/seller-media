@@ -1,0 +1,25 @@
+{
+  "product": [
+    {
+      "id": "a1d1",
+      "productdata": {
+        "productname": "laptop",
+        "brand": "lenovo",
+        "timeperiod": "1 year",
+        "contact": "67432787638",
+        "price": "800000"
+      }
+    },
+    {
+      "id": "6176",
+      "productdata": {
+        "productname": "tv",
+        "brand": "hp",
+        "timeperiod": "4 months",
+        "contact": "6712986481",
+        "price": "1232132"
+      }
+    }
+  ],
+  "buyproduct": []
+}
